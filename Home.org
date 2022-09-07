@@ -1,6 +1,6 @@
 *como utilizar o bot no termux*
 
-/para utilizar a mesma no termux é só da estes comandos abaixo, mas antes de tudo isso adicione o seu token na pasta /
+/para utilizar a mesma no termux é só da estes comandos abaixo, mas antes de tudo isso adicione o seu token na pasta [[https://github.com/islark/space/blob/main/config.json][config.json]]/
 
 * pkg update && pkg upgrade
 * cd /mnt/sdcard/*pasta a sua escolha*
