@@ -1,0 +1,9 @@
+*como utilizar o bot no termux*
+
+/para utilizar a mesma no termux é só da estes comandos abaixo, mas antes de tudo isso adicione o seu token na pasta /
+
+* pkg update && pkg upgrade
+* cd /mnt/sdcard/*pasta a sua escolha*
+* git clone https://github.com/islark/space
+* yarn install
+* node .
